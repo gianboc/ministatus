@@ -1,11 +1,11 @@
 {
   "host": "mini03",
-  "t": 1796059503,
-  "boot": 1794207727,
-  "uptime_s": 1851776,
-  "load": [35.64, 35.24, 34.60],
+  "t": 1796059803,
+  "boot": 1794207726,
+  "uptime_s": 1852077,
+  "load": [35.18, 35.30, 34.83],
   "cores": 48,
-  "mem_used": 136129159168,
+  "mem_used": 124866052096,
   "mem_total": 265577369600,
   "disk_root_pct": 41,
   "disk_home_pct": 88,
@@ -15,6 +15,6 @@
   "slurm_running": 3,
   "slurm_pending": 0,
   "slurm_cores": "36/12/0/48",
-  "slurm_jobs": [{"st":"R","c":8,"mem":"80G","el":"2:11:54","lim":"2-00:00:00"},{"st":"R","c":8,"mem":"60G","el":"6:42:59","lim":"UNLIMITED"},{"st":"R","c":20,"mem":"30G","el":"4-09:02:06","lim":"30-00:00:00"}],
+  "slurm_jobs": [{"st":"R","c":8,"mem":"80G","el":"2:16:55","lim":"2-00:00:00"},{"st":"R","c":8,"mem":"60G","el":"6:48:00","lim":"UNLIMITED"},{"st":"R","c":20,"mem":"30G","el":"4-09:07:07","lim":"30-00:00:00"}],
   "peers": {"mini01": true, "mini02": true}
 }
