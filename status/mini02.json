@@ -1,20 +1,20 @@
 {
   "host": "mini02",
-  "t": 1797580804,
+  "t": 1797581103,
   "boot": 1794216668,
-  "uptime_s": 3364136,
-  "load": [5.78, 5.35, 5.20],
+  "uptime_s": 3364435,
+  "load": [5.93, 5.29, 5.19],
   "cores": 48,
-  "mem_used": 9213956096,
+  "mem_used": 9223135232,
   "mem_total": 270140751872,
   "disk_root_pct": 39,
   "disk_home_pct": 80,
   "disk_home2_pct": 42,
-  "gpus": [{"util":0,"mem_used":82,"mem_total":8192}],
+  "gpus": [{"util":0,"mem_used":80,"mem_total":8192}],
   "sessions": 2,
   "slurm_running": 0,
   "slurm_pending": 0,
   "slurm_cores": "",
   "slurm_jobs": [],
-  "peers": {"mini01": true, "mini03": false}
+  "peers": {"mini01": true, "mini03": true}
 }
