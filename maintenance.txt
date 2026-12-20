@@ -3,3 +3,7 @@
 # Lines starting with # are ignored. Order does not matter: the page sorts newest first.
 
 2026-11-09 | minis were manually booted up after the weekend power outage in TOCEN04
+2026-11-17 | mini01 and mini03 drained ahead of the Slurm maintenance: no new jobs started, running jobs were left to finish
+2026-11-22 | mini01: Slurm now enforces by cgroup the cores, memory and GPU each job asks for (46 cores for jobs, 2 kept for the system)
+2026-11-23 | mini03: same change as mini01; both back in service
+2026-11-27 | mini01 back up after three unexplained stops (Nov 24, 25 and 26, 14 to 20 hours down each time); cause not found
